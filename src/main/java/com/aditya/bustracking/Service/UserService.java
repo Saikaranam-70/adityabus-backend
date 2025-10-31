@@ -29,7 +29,7 @@ public class UserService {
     }
 
     public Optional<User> findByEmail(String email) {
-        return userRepository.findByEmail(email);
+        return userRepository.findByPhoneNumber(email);
     }
 
     public List<User> getAllUsers() {
@@ -47,6 +47,6 @@ public class UserService {
     }
 
     public boolean existsByEmail(String email) {
-        return userRepository.existsByEmail(email);
+        return userRepository.existsByPhoneNumber(email);
     }
 }

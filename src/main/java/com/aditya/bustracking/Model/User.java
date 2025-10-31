@@ -17,7 +17,6 @@ public class User {
     private String username;
 
     @NotBlank
-    @Email
     @Indexed(unique = true)
     private String phoneNumber;
 
@@ -46,11 +45,11 @@ public class User {
     public String getUsername() { return username; }
     public void setUsername(String username) { this.username = username; }
 
-    public @NotBlank @Email String getPhoneNumber() {
+    public @NotBlank String getPhoneNumber() {
         return phoneNumber;
     }
 
-    public void setPhoneNumber(@NotBlank @Email String phoneNumber) {
+    public void setPhoneNumber(@NotBlank String phoneNumber) {
         this.phoneNumber = phoneNumber;
     }
 
